@@ -1,0 +1,9 @@
+{
+  "default_export_format": "all",
+  "report_directory": "reports",
+  "chart_directory": "reports/charts",
+  "maximum_displayed_rows": 10,
+  "default_ranking_metric": "performance_score",
+  "theme": "dark",
+  "history_enabled": true
+}

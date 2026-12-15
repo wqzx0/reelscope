@@ -16,3 +16,7 @@ dependencies = [
 
 [project.scripts]
 reelscope = "reelscope.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["reelscope*"]
+namespaces = false

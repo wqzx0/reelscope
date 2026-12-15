@@ -1,6 +1,6 @@
 # ReelScope
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555) ![Version](https://img.shields.io/badge/Version-1.0.0-555555)
+![Python](https://img.shields.io/badge/Python-3.15%2B-555555) ![Type](https://img.shields.io/badge/Type-CLI-555555) ![Version](https://img.shields.io/badge/Version-1.0.0-555555)
 
 A local-first analytics CLI for evaluating Instagram Reels from user-provided CSV/JSON exports or sample data. Developed by [wqzx0](https://github.com/wqzx0).
 
@@ -13,7 +13,9 @@ A local-first analytics CLI for evaluating Instagram Reels from user-provided CS
 
 ## Quick start
 
-Requires Python 3.10+ and the listed dependencies.
+Recommended interpreter: Python 3.15.3 (`.python-version`).
+
+Requires Python 3.15+ and the listed dependencies.
 
 ```bash
 git clone https://github.com/wqzx0/reelscope.git
